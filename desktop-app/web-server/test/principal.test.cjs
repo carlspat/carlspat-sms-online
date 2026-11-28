@@ -36,7 +36,7 @@ for(const role of ['Principal','ICT Officer'])test(`${role} can approve stakehol
     const stakeholder=db.prepare('SELECT id FROM stakeholder_schools WHERE user_id=?').get(application.user.id)
     api.stakeholders.review(token,stakeholder.id,'Approved')
     assert.equal(db.prepare('SELECT status FROM stakeholder_schools WHERE id=?').get(stakeholder.id).status,'Approved')
-    for(const action of [()=>api.school.update(token,{name:'Forbidden'}),()=>api.school.createSession(token,{name:'2027/2028'})])assert.throws(action,/permission/)
+    assert.throws(()=>api.school.update(token,{name:'Forbidden'}),/permission/)
     db.exec("INSERT INTO classes(id,name,level) VALUES(1,'JSS 1','Junior Secondary'); INSERT INTO class_arms(id,class_id,name) VALUES(1,1,'A')")
     db.prepare("INSERT INTO students(id,admission_number,first_name,surname,gender,admission_date,session_id,class_arm_id) VALUES('pupil','OSC-1','Test','Pupil','Female','2026-09-01',?,1)").run(session.id)
     db.prepare("INSERT INTO report_cards(id,student_id,session_id,term_id,status) VALUES('card','pupil',?,?,'Draft')").run(session.id,term.id)

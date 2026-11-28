@@ -16,7 +16,7 @@
   "src/CloudSyncPanel.tsx": "47c04ca458393aa1fa6b6d40ba8d66c28ca576bc802538e3b783f78928cc84e4",
   "src/global.d.ts": "4f47ef6a009b225ed7b7d10a308e96a112d7932f257de1eaa5a461645f54c1c3",
   "src/main.tsx": "7a4fcea2fcc6fced8c1ec7ab889e46e87d5890e23e1fb3015ed09475c7961480",
-  "src/ModulePage.tsx": "37c692b6219d9d0c187b688e7869d96a18e1192aef2d6d51ae56aa74410ba34f",
+  "src/ModulePage.tsx": "9192068d154e963d01a9b616e73b66c1a89ed54e2b26c25397a116e220391e32",
   "src/MyAccount.tsx": "853cf9b5bb21b2a2631788d03ae3a3e0691d023b99a701722e638418a0ef1900",
   "src/OnlineWorkspace.tsx": "4eb4b09dbe9f532afd2e5d614894bb86eb4b441558802261379e63b4741e7b7f",
   "src/payment-accounts.ts": "e51cfa7b957e7859cbf6b801ad5ec7e825a42e6017c5c40a710ce23db994618f",
@@ -29,7 +29,7 @@
   "electron/portable-backup.cjs": "015184b98045cf633b9ff5e265f376f14dbd9d85fd654a233755d34ee2baea15",
   "electron/preload.cjs": "2638ad0acb20e3f69e21a627e819f409b98ab2b43b538adf8d68ae78d4f5ce13",
   "electron/schema.sql": "ae3b5b045c7c101832ef7d7ac5d7878ea2ec52bf64dbf4cec279a20b0e8b4cd0",
-  "electron/services.cjs": "bc3746eb2914ca896ae867f54ace3603e7d8a199a671f3e751f9bb5845363664",
+  "electron/services.cjs": "c11108a611018913f90b022ee5c2e86c93290f091aa385340729f5defcadeb40",
   "electron/storage.cjs": "e32790eaffab4066362882d075589456437ae45bf30ce0d31644137a3d1af4ad",
   "electron/sync.cjs": "45030407969664af683a02f3d3c3262c068fc2f7e3cac26c2492f45fcf41a97b",
   "public/olufunmilayo-logo.png": "983858278501565f9fc1b6bf10468ed44743bf3374f53fa3079aa15238e64a82",
@@ -44,7 +44,7 @@
   "web-server/test/api.test.cjs": "bc45fa14ab690cdc961b3441c656cd2be8b16ab77ac9bd9f6d5132ae026cabae",
   "web-server/test/cloudinary-fixture.cjs": "e08880298bd3b8e24986c1176c590bccdef999afb5a1648e2e3b32915e5ff209",
   "web-server/test/cloudinary.test.cjs": "226d3f9e9a99d456f4aebaa2aeb57d16fa8a6f019373f270f5680d80eb4141e5",
-  "web-server/test/principal.test.cjs": "59ac5f91e4c729fcfad33d6a67e6449b18f000c94bf1f4d04dfa6c5598bb83a8",
+  "web-server/test/principal.test.cjs": "ee57698c599f5b293c5109d878b8cbcf61b378a35ef11869829c5ec94ea44d7b",
   "web-server/test/services.test.cjs": "93ca3eaf6af5897ec32d701ba33fbddda7b5c2230d567432edbde9a5cc03662d",
   "web-server/test/state.test.cjs": "26a693292f0423b5da3d1398a0b0373a10d8faee22dc94c78592f9152ba5c4f0"
 }
